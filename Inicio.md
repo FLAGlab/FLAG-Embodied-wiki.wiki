@@ -1,6 +1,10 @@
 Welcome to the FLAG-Embodied-wiki wiki!
 
-[text](../Para-empezar)
+[text](../Para-Empezar)
+
+[text](../Estructura-del-proyecto)
+
+[text](../Captura-de-datos)
 
 [text](../Almacenamiento-de-los-datos)
 
