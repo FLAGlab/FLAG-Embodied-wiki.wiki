@@ -1,11 +1,11 @@
 Welcome to the FLAG-Embodied-wiki wiki!
 
-[text](Para-Empezar)
+[text](Get-Started)
 
-[text](Estructura-del-proyecto)
+[text](Project-Structure)
 
-[text](Captura-de-datos)
+[text](Data-Collection)
 
-[text](Almacenamiento-de-los-datos)
+[text](Data-Storage)
 
-[text](Pipelines-de-transformación-de-dato)
+[text](Data-Transformation-Pipelines)
